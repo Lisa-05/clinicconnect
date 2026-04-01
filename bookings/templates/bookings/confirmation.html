@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Booking Confirmation - ClinicConnect</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        .details { margin-bottom: 20px; }
+        .details p { font-size: 18px; }
+        button { padding: 10px; font-size: 16px; background-color: #4CAF50; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #45a049; }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+    <a href="/booking/">Book Appointment</a>
+    <a href="/confirmation/">Confirmation</a>
+</div>
+    <h1>Appointment Confirmed!</h1>
+    <div class="details">
+        <p><strong>Doctor:</strong> {{ appointment.doctor_name }}</p>
+        <p><strong>Date:</strong> {{ appointment.date }}</p>
+        <p><strong>Time:</strong> {{ appointment.time }}</p>
+    </div>
+
+    <form action="/booking/">
+        <button type="submit">Book Another Appointment</button>
+    </form>
+</body>
+</html>
